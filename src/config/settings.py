@@ -6,6 +6,8 @@ DATA_DIR = PROJECT_ROOT / "data"
 
 BRONZE_DIR = DATA_DIR / "bronze" / "yellow_taxi"
 
+SILVER_DIR = DATA_DIR / "silver" / "yellow_taxi"
+
 REFERENCE_DIR = DATA_DIR / "bronze" / "reference"
 
 LOG_DIR = PROJECT_ROOT / "logs"
