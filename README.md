@@ -113,12 +113,27 @@ Tarifas superiores a US$ 500 em viagens com duração de até 5 minutos.
 
 Os arquivos Silver também passam por validações de integridade e consistência antes da construção da camada Gold.
 
-Dashboard — Power BI
+
+
+## Dashboard — Power BI
 
 O dashboard foi desenvolvido para explorar os indicadores produzidos pela camada Gold, dividido em três páginas:
 
-Visão Geral: evolução diária das corridas e receitas, indicadores gerais e distribuição por horário.
+### 1. Visão Geral
 
-Análise Geográfica: distribuição de embarques e desembarques por região e zonas com maior volume de viagens.
+![Visão Geral](screenshots/nyc-taxi-analytics.jpg)
 
-Formas de Pagamento: participação, receita e tarifa média por modalidade de pagamento.
+### 2. Análise Geográfica
+
+![Análise Geográfica](screenshots/analise-geografica-de-corridas.jpg)
+
+### 3. Formas de Pagamento
+
+![Formas de Pagamento](screenshots/formas-de-pagamento.jpg)
+
+
+
+
+
+
+
